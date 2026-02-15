@@ -1,0 +1,152 @@
+# =========================================================
+
+# Underwater Image Processing – Polymetallic Nodule Detection
+
+# Full .gitignore
+
+# =========================================================
+
+# =========================
+
+# 1. DATASETS & IMAGES
+
+# =========================
+
+# Classification Algorithm Images
+
+Classification-Algorithms/images/
+
+# YOLO / Nodule Detection Dataset
+
+Nodule Detection/dataset/images/train/
+Nodule Detection/dataset/images/val/
+Nodule Detection/dataset/labels/train/
+Nodule Detection/dataset/labels/val/
+
+# Source Raw Database
+
+source-database/
+
+# Enhanced / Generated Images
+
+enhanced-images/
+
+# Local experiment images (optional keep/remove)
+
+
+
+
+# =========================
+
+# 3. RESEARCH DOCUMENTS
+
+# =========================
+
+final-draft.pdf
+Final PPT Edit.pptx
+review.pptx
+
+# =========================
+
+# 4. PYTHON
+
+# =========================
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+*.pyc.*
+
+# Virtual Environments
+
+venv/
+env/
+ENV/
+.venv/
+
+# Pip / Build
+
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Logs
+
+*.log
+
+# =========================
+
+# 5. JUPYTER / EXPERIMENTS
+
+# =========================
+
+.ipynb_checkpoints/
+*.ipynb
+
+# =========================
+
+# 6. IDE / EDITOR
+
+# =========================
+
+# VS Code
+
+.vscode/
+
+# PyCharm / IntelliJ
+
+.idea/
+
+# Sublime
+
+*.sublime-workspace
+*.sublime-project
+
+# =========================
+
+# 7. OPERATING SYSTEM
+
+# =========================
+
+# Windows
+
+Thumbs.db
+Desktop.ini
+
+# macOS
+
+.DS_Store
+
+# Linux
+
+*~
+
+# =========================
+
+# 8. OPTIONAL GLOBAL IMAGE IGNORE
+
+# (Uncomment if you want ALL images ignored)
+
+# =========================
+
+# *.jpg
+
+# *.jpeg
+
+# *.png
+
+# *.tif
+
+# *.bmp
+
+# =========================
+
+# 9. MISC
+
+# =========================
+
+*.tmp
+*.temp
+.cache/

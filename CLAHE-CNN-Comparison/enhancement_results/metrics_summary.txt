@@ -1,0 +1,3 @@
+Final Training Loss: 0.0010
+Final Validation Loss: 0.0011
+Model saved to: enhancement_results\enhancement_model.keras

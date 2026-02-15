@@ -1,0 +1,103 @@
+# ==============================
+
+# Core Scientific Libraries
+
+# ==============================
+
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+
+# ==============================
+
+# Image Processing
+
+# ==============================
+
+opencv-python
+opencv-contrib-python
+Pillow
+scikit-image
+imgaug
+
+# ==============================
+
+# Machine Learning (SVM)
+
+# ==============================
+
+scikit-learn
+joblib
+
+# ==============================
+
+# Deep Learning (CNN Enhancement)
+
+# ==============================
+
+tensorflow
+keras
+
+# (If using PyTorch instead of TensorFlow, use below)
+
+# torch
+
+# torchvision
+
+# torchaudio
+
+# ==============================
+
+# YOLOv5 Object Detection
+
+# ==============================
+
+ultralytics
+PyYAML
+tqdm
+
+# YOLOv5 additional deps
+
+requests
+psutil
+py-cpuinfo
+thop
+
+# ==============================
+
+# Data Handling & Utilities
+
+# ==============================
+
+albumentations
+tifffile
+imageio
+
+# ==============================
+
+# Visualization / Metrics
+
+# ==============================
+
+scikit-plot
+plotly
+
+# ==============================
+
+# Jupyter (Optional – Research)
+
+# ==============================
+
+notebook
+ipykernel
+
+# ==============================
+
+# File Handling / Excel Results
+
+# ==============================
+
+openpyxl
+xlsxwriter

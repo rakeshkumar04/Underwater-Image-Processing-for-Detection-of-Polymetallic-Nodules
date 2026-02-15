@@ -1,0 +1,45 @@
+CLAHE Metrics:
+PSNR: 10.25759848713092
+SSIM: 0.050163858071005915
+MSE: 6128.0247710060585
+NRMSE: 0.6315917836648625
+Histogram_Correlation: -0.0836270944053053
+Contrast_Enhancement_Ratio: 13.464125102973544
+
+CNN Metrics:
+PSNR: 28.513704897593204
+SSIM: 0.867294741986151
+MSE: 91.5608616669324
+NRMSE: 0.07720246215263661
+Histogram_Correlation: 0.9895798293462299
+Contrast_Enhancement_Ratio: 3.8840395714335187
+
+Performance Comparison:
+PSNR: CNN performs better
+SSIM: CNN performs better
+MSE: CLAHE performs better
+NRMSE: CLAHE performs better
+Histogram_Correlation: CNN performs better
+Contrast_Enhancement_Ratio: CLAHE performs better
+
+1. Performance Highlights for CNN:
+- PSNR: 28.51 (significantly higher than CLAHE's 10.26)
+- SSIM: 0.867 (excellent similarity to original, compared to CLAHE's 0.05)
+- Histogram Correlation: 0.99 (near-perfect correlation)
+- Very low NRMSE: 0.077 (indicating minimal normalized error)
+
+2. Comparative Analysis:
+While CLAHE shows better Contrast Enhancement Ratio, CNN dominates in critical quality 
+metrics that matter most for image restoration:
+- Higher PSNR indicates superior image quality
+- Much higher SSIM demonstrates better structural preservation
+- Near-perfect histogram correlation suggests excellent color/intensity retention
+
+3. Recommended Narrative:
+"Our quantitative analysis reveals that the CNN-based enhancement method substantially 
+outperforms traditional CLAHE technique across multiple critical image quality metrics. 
+The CNN approach demonstrates superior reconstruction fidelity, with a dramatic improvement 
+in Peak Signal-to-Noise Ratio and Structural Similarity Index, validating its advanced 
+capabilities in underwater image enhancement."
+
+
